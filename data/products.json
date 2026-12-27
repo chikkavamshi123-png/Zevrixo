@@ -1,0 +1,8 @@
+[
+  {"id":"wash","name":"pH Neutral Car Wash Shampoo, 1 L","category":"Car care","price":499,"visual":"✦","color":"#dce8df","image":"assets/car-care-kit.jpg"},
+  {"id":"freshener","name":"Long Lasting Helmet & Car Freshener","category":"Accessories","price":349,"visual":"◉","color":"#eee1c6","image":""},
+  {"id":"microfiber","name":"Ultra Plush Microfiber Towel Set","category":"Car care","price":599,"visual":"≋","color":"#d9e0ed","image":"assets/car-care-kit.jpg"},
+  {"id":"holder","name":"360° Magnetic Phone Mount","category":"Accessories","price":799,"visual":"⌾","color":"#e7d6cf","image":""},
+  {"id":"tyre","name":"Bike Chain Clean & Lube Kit","category":"Bike care","price":649,"visual":"◒","color":"#d3dfdf","image":""},
+  {"id":"organizer","name":"Premium Seat-back Car Organizer","category":"Accessories","price":899,"visual":"▤","color":"#e4ddcb","image":""}
+]

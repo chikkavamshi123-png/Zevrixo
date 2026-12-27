@@ -1,0 +1,1 @@
+.product-art img{height:100%;width:100%;object-fit:contain;position:relative;z-index:2;padding:8px}.product-art:has(img):after{display:none}.product-art:has(img) small{z-index:3}
